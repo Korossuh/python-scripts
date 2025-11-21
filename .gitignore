@@ -1,0 +1,9 @@
+#Ignorar entornos
+env/
+venv/
+.env/
+.venv/
+#Ignorar carpeta especifica creada para un modulo
+Downloads/
+#Ignorar archivos descargados
+*.mp4
